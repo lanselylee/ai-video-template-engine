@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "template_id": "demo-vlog-template",
+  "category": "vlog",
+  "source_reference": "reference-video-placeholder.mp4",
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24
+  },
+  "slots": [
+    {
+      "id": "opening_gallery",
+      "type": "replaceable_video",
+      "role": "opening slide or gallery motion",
+      "start": 0.0,
+      "duration": 3.0,
+      "required": true,
+      "effects": [
+        {
+          "type": "gallery_slide",
+          "direction": "up",
+          "rotation_degrees": -3,
+          "notes": "Approximation of a tilted phone-gallery slide opening."
+        }
+      ]
+    },
+    {
+      "id": "main_clip_1",
+      "type": "replaceable_video",
+      "role": "first vlog moment",
+      "start": 3.0,
+      "duration": 2.5,
+      "required": true
+    },
+    {
+      "id": "main_clip_2",
+      "type": "replaceable_video",
+      "role": "second vlog moment",
+      "start": 5.5,
+      "duration": 2.5,
+      "required": false
+    }
+  ],
+  "text_layers": [
+    {
+      "id": "opening_title",
+      "text": "edit this title",
+      "start": 0.25,
+      "duration": 2.4,
+      "position": "center",
+      "font_size": 52,
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#111111",
+        "stroke_width": 2
+      },
+      "editable": true
+    }
+  ],
+  "audio_layers": [
+    {
+      "id": "reference_audio",
+      "source": "audio/reference_audio.m4a",
+      "start": 0.0,
+      "locked_to_template": true
+    }
+  ],
+  "transitions": [
+    {
+      "from_slot": "opening_gallery",
+      "to_slot": "main_clip_1",
+      "type": "cut",
+      "start": 3.0,
+      "duration": 0.0
+    }
+  ]
+}

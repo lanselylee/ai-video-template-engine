@@ -1,0 +1,10 @@
+{
+  "slot_overrides": {
+    "opening_gallery": "examples/replacement-assets/01_opening.mp4",
+    "main_clip_1": "examples/replacement-assets/02_daily_moment.mp4",
+    "main_clip_2": "examples/replacement-assets/03_detail_shot.mp4"
+  },
+  "text_overrides": {
+    "opening_title": "a day in my life"
+  }
+}

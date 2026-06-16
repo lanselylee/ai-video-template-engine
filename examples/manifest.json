@@ -1,0 +1,24 @@
+{
+  "name": "demo-assets",
+  "assets_dir": "examples/replacement-assets",
+  "assets": [
+    {
+      "id": "asset_01",
+      "path": "examples/replacement-assets/01_opening.mp4",
+      "order": 1,
+      "suggested_slot": "opening_gallery"
+    },
+    {
+      "id": "asset_02",
+      "path": "examples/replacement-assets/02_daily_moment.mp4",
+      "order": 2,
+      "suggested_slot": "main_clip_1"
+    },
+    {
+      "id": "asset_03",
+      "path": "examples/replacement-assets/03_detail_shot.mp4",
+      "order": 3,
+      "suggested_slot": "main_clip_2"
+    }
+  ]
+}
